@@ -9,7 +9,12 @@ Pour l'année 2021-2022, une équipe de 5 élèves de 3A représentera le collè
 
 # Modification du drone
 
+La plate-forme choisie est équipée d'une stack Mamba et alimenté par une LiPo 3S.<br>
+Pour des raisons pratiques le drone est équipé de pieds en PVC expansé et la charge utile est dans un coffret en dessous.
+
 # Drone de secours (antoine)
+Suite à une panne du récepteur, Antoine nous prête un de ses drones perso (+ radio et chargeur) pour remplacer celui du collège.
+
 
 # Charge utile
 Le but du projet est de connaitre la température au sol de la zone survolée. <br>
